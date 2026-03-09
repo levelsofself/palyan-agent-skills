@@ -1,0 +1,28 @@
+{
+  "name": "palyan-agent-skills",
+  "description": "Agent Skills for multi-agent AI governance by Palyan Family AI System",
+  "plugins": [
+    {
+      "name": "governance-skills",
+      "description": "Multi-agent governance patterns - behavioral enforcement, drift detection, audit trails",
+      "version": "1.0.0",
+      "author": "Palyan Family AI System",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
+      "skills": [
+        "skills/multi-agent-governance"
+      ],
+      "strict": false,
+      "category": "Enterprise & Communication",
+      "tags": [
+        "governance",
+        "multi-agent",
+        "mcp",
+        "nervous-system",
+        "audit"
+      ]
+    }
+  ]
+}
